@@ -53,9 +53,10 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:abstract">A young woman is forced into an unhappy marriage.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;Mehalah Sharland, affectionately known as “Glory” by her suitors, is an impoverish young woman who lives by raising livestock on a small, rented farm, where she cares for her aged and sickly mother. She hopes to marry her betrothed, George De Witt, but their union is threatened by her new landlord, a cruel and cold man, who desires Mehalah for himself.&lt;/p&gt;
+			&lt;p&gt;After her betrothed goes missing and her house burns down, Mehalah finds herself forced to rely on the protection of her landlord, who takes this opportunity to finally bind himself to the woman he desires.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/54404</dc:source>
